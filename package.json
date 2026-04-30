@@ -1,0 +1,30 @@
+{
+  "name": "mimo-frontend-ai",
+  "version": "1.0.0",
+  "description": "前端开发者的 MiMo AI 工具箱 — 设计稿分析、代码生成、组件审查、文档生成",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mimo-fe": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "review": "node src/cli.js review",
+    "generate": "node src/cli.js generate",
+    "analyze": "node src/cli.js analyze",
+    "docs": "node src/cli.js docs",
+    "example:review": "node examples/review-example.js",
+    "example:generate": "node examples/generate-example.js"
+  },
+  "keywords": [
+    "mimo",
+    "xiaomi",
+    "frontend",
+    "ai",
+    "code-review",
+    "design-analysis",
+    "component-generator"
+  ],
+  "author": "HansterJia",
+  "license": "MIT"
+}
